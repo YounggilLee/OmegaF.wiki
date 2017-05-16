@@ -11,7 +11,6 @@ Application details,
 **Design**
 [[images/design.PNG]]
 
-**UML**
 [[images/uml.PNG]]
 
 
