@@ -9,7 +9,6 @@ Application details,
 [[images/data.PNG]]
 
 
-**Design**
 [[images/design.PNG]]
 
 [[images/uml.PNG]]
