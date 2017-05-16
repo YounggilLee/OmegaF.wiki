@@ -7,6 +7,7 @@ Application details,
   The application has 6 menus to perform. The owner or the cashier can register, delete and search items(games). If new rental item is stocked, the rental shop keeper can register. The shop keeper is available to delete the item if an item can not be rented anymore. Furthermore, it allows the user to set rent and return status of the items. When an item is rented, the application keeps displaying the item status as ‘rented’ until it is returned. This application will mange the items of the game rental shop.
 
 [[images/data.PNG]]
+### Design
 
 
 [[images/design.PNG]]
